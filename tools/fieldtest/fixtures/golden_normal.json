@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0",
+    "runId": 1,
+    "appVersionName": "0.1.4",
+    "appVersionCode": 4,
+    "androidApiLevel": 34,
+    "deviceModel": "Pixel 7",
+    "manufacturer": "Google",
+    "isEmulator": false,
+    "createdEpochMs": 1766415600000,
+    "thermalApiAvailable": true,
+    "targetAnalysisSize": "1280x720"
+  },
+  "config": {
+    "mode": "COMPETITIVE",
+    "preset": "SINGLE_EXPECTED",
+    "durationMs": 15000,
+    "warmUpMs": 3000,
+    "bucketMs": 5000,
+    "expectedIds": [0],
+    "expectedLabels": [
+    "RED"
+  ],
+    "enrolledOutfitCount": 0,
+    "manualContext": {
+      "distance": "MID_2_4M",
+      "lighting": "BRIGHT_INDOOR",
+      "visibleBands": "HEAD_AND_WRISTS"
+    }
+  },
+  "status": "COMPLETE",
+  "interruptReason": null,
+  "analyzerAvailable": true,
+  "emptyRun": false,
+  "activeDurationMs": 15000,
+  "warmUpDurationMs": 3000,
+  "analyzedFps": 2.0,
+  "publishedFps": 2.0,
+  "counters": {
+    "delivered": 30,
+    "analyzed": 30,
+    "published": 30,
+    "skippedNotReady": 0,
+    "skippedNonMonotonic": 0,
+    "skippedThermal": 0,
+    "skippedFallback": 0,
+    "skippedInvalidTransform": 0,
+    "unclassified": 0,
+    "counterResets": 0,
+    "droppedTelemetryEvents": 0,
+    "warmUpInFlightExcluded": 0,
+    "inFlightAtEnd": 0
+  },
+  "latencyMs": {
+      "count": 30,
+      "meanMs": 42.0,
+      "medianMs": 42.0,
+      "p95Ms": 42.0,
+      "maxMs": 42.0,
+      "minMs": 42.0,
+      "overflowCount": 0,
+      "approximate": false
+    },
+  "gapsOver600Ms": 0,
+  "maxInterResultGapMs": 500,
+  "timeToFirstConfirmedMs": 42,
+  "geometry": {
+    "width": 1280,
+    "height": 720,
+    "rotationDegrees": 0,
+    "dimensionChanges": 0,
+    "rotationChanges": 0
+  },
+  "copyStats": {
+    "emptyFrames": 0,
+    "regionFrames": 30,
+    "fullFrames": 0,
+    "totalCopiedPixels": 540000,
+    "avgCopiedPixelsPerAnalyzed": 18000.0,
+    "emptyRatio": 0.0,
+    "regionRatio": 1.0,
+    "fullFrameRatio": 0.0
+  },
+  "stageStats": {
+    "convertMs": {
+      "count": 30,
+      "meanMs": 3.0,
+      "medianMs": 3.0,
+      "p95Ms": 3.0,
+      "maxMs": 3.0,
+      "minMs": 3.0,
+      "overflowCount": 0,
+      "approximate": true
+    },
+    "rotateMs": {
+      "count": 30,
+      "meanMs": 0.0,
+      "medianMs": 0.0,
+      "p95Ms": 0.0,
+      "maxMs": 0.0,
+      "minMs": 0.0,
+      "overflowCount": 0,
+      "approximate": false
+    },
+    "inferenceMs": {
+      "count": 30,
+      "meanMs": 32.0,
+      "medianMs": 32.0,
+      "p95Ms": 32.0,
+      "maxMs": 32.0,
+      "minMs": 32.0,
+      "overflowCount": 0,
+      "approximate": true
+    },
+    "copyMs": {
+      "count": 30,
+      "meanMs": 1.2,
+      "medianMs": 1.2,
+      "p95Ms": 1.2,
+      "maxMs": 1.2,
+      "minMs": 1.2,
+      "overflowCount": 0,
+      "approximate": true
+    },
+    "matchMs": {
+      "count": 30,
+      "meanMs": 0.25,
+      "medianMs": 0.25,
+      "p95Ms": 0.25,
+      "maxMs": 0.25,
+      "minMs": 0.25,
+      "overflowCount": 0,
+      "approximate": true
+    },
+    "mapMs": {
+      "count": 30,
+      "meanMs": 0.15,
+      "medianMs": 0.15,
+      "p95Ms": 0.15,
+      "maxMs": 0.15,
+      "minMs": 0.15,
+      "overflowCount": 0,
+      "approximate": true
+    }
+  },
+  "thermal": {
+    "normalMs": 15000,
+    "moderateMs": 0,
+    "severeMs": 0,
+    "criticalMs": 0,
+    "unavailableMs": 0,
+    "fallbackThrottledMs": 0,
+    "measuredAvailable": true,
+    "transitions": 0
+  },
+  "heap": {
+    "startUsedBytes": 24000000,
+    "endUsedBytes": 24000000,
+    "peakUsedBytes": 24000000,
+    "maxHeapBytes": 256000000,
+    "sampleCount": 16
+  },
+  "recognition": {
+    "preset": "SINGLE_EXPECTED",
+    "expectedLabels": [
+    "RED"
+  ],
+    "scoredFrames": 30,
+    "analyzedEmptySceneFrames": 0,
+    "noPoseFrames": 0,
+    "completeMatchFrames": 30,
+    "framesWithMissedExpected": 0,
+    "missedExpectedIdCount": 0,
+    "framesWithUnexpected": 0,
+    "unexpectedIdCount": 0,
+    "falseConfirmationFrames": 0,
+    "ambiguousFrames": 0,
+    "unconfirmedPoseFrames": 0,
+    "unconfirmedDurationMs": 42,
+    "completeMatchRate": 1.0,
+    "falseConfirmationRate": null,
+    "ambiguousRate": 0.0,
+    "missedFrameRate": 0.0,
+    "unexpectedFrameRate": 0.0
+  },
+  "buckets": [
+    {
+      "index": 0,
+      "startOffsetMs": 0,
+      "endOffsetMs": 5000,
+      "durationMs": 5000,
+      "isPartial": false,
+      "delivered": 10,
+      "analyzed": 10,
+      "published": 10,
+      "skipped": 0,
+      "analyzedFps": 2.0,
+      "publishedFps": 2.0,
+      "meanLatencyMs": 42.0,
+      "maxLatencyMs": 42.0,
+      "p95LatencyMs": 42.0,
+      "gapsOver600Ms": 0,
+      "dominantThermal": "NORMAL",
+      "fallbackThrottled": false,
+      "fullFrameRatio": 0.0,
+      "heapUsedBytes": 24000000
+    },
+    {
+      "index": 1,
+      "startOffsetMs": 5000,
+      "endOffsetMs": 10000,
+      "durationMs": 5000,
+      "isPartial": false,
+      "delivered": 10,
+      "analyzed": 10,
+      "published": 10,
+      "skipped": 0,
+      "analyzedFps": 2.0,
+      "publishedFps": 2.0,
+      "meanLatencyMs": 42.0,
+      "maxLatencyMs": 42.0,
+      "p95LatencyMs": 42.0,
+      "gapsOver600Ms": 0,
+      "dominantThermal": "NORMAL",
+      "fallbackThrottled": false,
+      "fullFrameRatio": 0.0,
+      "heapUsedBytes": 24000000
+    },
+    {
+      "index": 2,
+      "startOffsetMs": 10000,
+      "endOffsetMs": 15000,
+      "durationMs": 5000,
+      "isPartial": false,
+      "delivered": 10,
+      "analyzed": 10,
+      "published": 10,
+      "skipped": 0,
+      "analyzedFps": 2.0,
+      "publishedFps": 2.0,
+      "meanLatencyMs": 42.0,
+      "maxLatencyMs": 42.0,
+      "p95LatencyMs": 42.0,
+      "gapsOver600Ms": 0,
+      "dominantThermal": "NORMAL",
+      "fallbackThrottled": false,
+      "fullFrameRatio": 0.0,
+      "heapUsedBytes": 24000000
+    }
+  ],
+  "caveats": [
+    "Delivered count reflects frames reaching PlayerTracker.analyze(); CameraX KEEP_ONLY_LATEST drops before delivery are not measurable.",
+    "Throughput FPS uses counted events divided by elapsed active duration, not averaged instantaneous FPS.",
+    "Recognition checks compare published IDs against manual operator expectations; this is not a verified accuracy measurement.",
+    "JVM heap figures track managed Java heap only, not total process or native/MediaPipe memory.",
+    "Histogram percentiles (median, p95) are approximate for values >= 50 ms; overflow bin starts at 5000 ms (exact max is preserved)."
+  ]
+}
